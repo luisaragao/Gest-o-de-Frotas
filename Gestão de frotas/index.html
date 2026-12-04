@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <title>Gestão de frotas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="container">
+
+      <h1>Gestão de frotas</h1>
+
+      <div class="formulario">
+        <input type="text" id="input-placa" placeholder="Placa">
+        <input type="text" id="input-modelo" placeholder="Modelo">
+        <input type="text" id="input-cor" placeholder="Cor">
+        <input type="number" id="input-ano" placeholder="Ano">
+        <button id="btn-adicionar" onclick="adicionar()">Adicionar</button>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Placa</th>
+            <th>Modelo</th>
+            <th>Cor</th>
+            <th>Ano</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody id="tabela">
+        </tbody>
+      </table>
+
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
